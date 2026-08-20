@@ -13,6 +13,14 @@ This repository is intentionally **not** the private production app. It contains
 - Independent logging cadence using a simple EMA-style expected next workout date.
 - Public example inputs and outputs with no private users, keys, tokens, model weights, or backend URLs.
 
+## Product Media
+
+The `media/` folder includes the public-facing product materials used alongside this case study:
+
+- `media/Muscel_Pitch_Deck.pptx` — pitch deck.
+- `media/demo.MOV` — app demo video.
+- `media/team-video.MOV` — team/product video.
+
 ## Screenshots
 
 Add product screenshots or App Store screenshots to `docs/screenshots/`.
@@ -47,6 +55,10 @@ Suggested files:
 │   ├── sample-user-input.json
 │   ├── sample-routine-output.json
 │   └── sample-projection-output.json
+├── media/
+│   ├── Muscel_Pitch_Deck.pptx
+│   ├── demo.MOV
+│   └── team-video.MOV
 └── docs/
     ├── architecture.md
     ├── privacy-and-sanitization.md
