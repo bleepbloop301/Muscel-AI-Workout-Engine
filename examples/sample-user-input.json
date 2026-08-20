@@ -1,0 +1,60 @@
+{
+  "age": 22,
+  "gender": "male",
+  "bodyweightLbs": 180,
+  "experienceLevel": 2.5,
+  "goal": "hypertrophy",
+  "freeTimeByDay": {
+    "Monday": 60,
+    "Tuesday": 0,
+    "Wednesday": 60,
+    "Thursday": 0,
+    "Friday": 60,
+    "Saturday": 0,
+    "Sunday": 0
+  },
+  "availableExercises": [
+    "Dumbbell Incline Press",
+    "Cable Fly",
+    "Dumbbell Flat Press",
+    "Single-Arm Dumbbell Row",
+    "Lat Pulldown",
+    "Dumbbell Bulgarian Split Squat",
+    "Dumbbell Shoulder Press",
+    "Dumbbell Lateral Raise",
+    "Dumbbell Hammer Curl",
+    "Tricep Pushdown",
+    "Cable Crunch"
+  ],
+  "sampleLogs": [
+    {
+      "date": "2026-07-01",
+      "exercise": "Dumbbell Incline Press",
+      "weight": 55,
+      "reps": 10,
+      "setSlot": 1
+    },
+    {
+      "date": "2026-07-01",
+      "exercise": "Dumbbell Incline Press",
+      "weight": 55,
+      "reps": 9,
+      "setSlot": 2
+    },
+    {
+      "date": "2026-07-05",
+      "exercise": "Dumbbell Incline Press",
+      "weight": 60,
+      "reps": 9,
+      "setSlot": 1
+    },
+    {
+      "date": "2026-07-09",
+      "exercise": "Dumbbell Incline Press",
+      "weight": 60,
+      "reps": 10,
+      "setSlot": 1
+    }
+  ],
+  "exampleGoalDate": "2026-07-13"
+}

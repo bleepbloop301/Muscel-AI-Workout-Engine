@@ -1,0 +1,47 @@
+{
+  "goal": "hypertrophy",
+  "trainingDays": [
+    {
+      "day": "Monday",
+      "sets": [
+        {
+          "exercise": "Dumbbell Incline Press",
+          "setNumber": 1,
+          "realistic": {
+            "weight": 75,
+            "reps": 10
+          }
+        }
+      ]
+    },
+    {
+      "day": "Wednesday",
+      "sets": [
+        {
+          "exercise": "Single-Arm Dumbbell Row",
+          "setNumber": 1,
+          "realistic": {
+            "weight": 80,
+            "reps": 10
+          }
+        }
+      ]
+    },
+    {
+      "day": "Friday",
+      "sets": [
+        {
+          "exercise": "Dumbbell Bulgarian Split Squat",
+          "setNumber": 1,
+          "realistic": {
+            "weight": 105,
+            "reps": 10
+          }
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Example output only; generated from sanitized deterministic logic."
+  ]
+}

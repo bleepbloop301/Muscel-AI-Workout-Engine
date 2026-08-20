@@ -1,0 +1,19 @@
+{
+  "name": "muscel-ai-workout-engine",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Sanitized public case study for Muscel workout generation and progression projection logic.",
+  "type": "module",
+  "scripts": {
+    "demo": "node src/index.js",
+    "check:secrets": "node scripts/check-secrets.js"
+  },
+  "keywords": [
+    "fitness",
+    "workout",
+    "routine-generation",
+    "progression",
+    "case-study"
+  ],
+  "license": "MIT"
+}

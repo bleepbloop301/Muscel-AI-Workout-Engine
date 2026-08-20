@@ -1,0 +1,37 @@
+{
+  "goalDate": "2026-07-13",
+  "goals": {
+    "conservative": {
+      "weight": 55,
+      "reps": 11
+    },
+    "realistic": {
+      "weight": 60,
+      "reps": 10
+    },
+    "reach": {
+      "weight": 65,
+      "reps": 9
+    }
+  },
+  "projection": [
+    {
+      "date": "2026-07-09",
+      "conservative": 72.4,
+      "realistic": 78.7,
+      "reach": 85.0
+    },
+    {
+      "date": "2026-07-12",
+      "conservative": 73.5,
+      "realistic": 79.9,
+      "reach": 86.3
+    },
+    {
+      "date": "2026-07-15",
+      "conservative": 74.6,
+      "realistic": 81.1,
+      "reach": 87.6
+    }
+  ]
+}
